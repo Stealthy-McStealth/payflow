@@ -1,0 +1,15 @@
+[project]
+name = "payflow"
+version = "2.4.1"
+description = "Payment processing platform for international e-commerce"
+requires-python = ">=3.9"
+dependencies = [
+    "pydantic>=2.0.0",
+    "fastapi>=0.100.0",
+    "httpx>=0.24.0",
+    "python-dateutil>=2.8.0",
+]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
